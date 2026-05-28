@@ -1,0 +1,4 @@
+﻿Model,Accuracy,F1_macro,F1_weighted,MCC,Train_time(s)
+Naive Bayes,0.7708,0.5634,0.7449,0.5737,2.8
+SVM,0.7808,0.549,0.7393,0.5641,1.2
+BiLSTM,0.7346,0.6377,0.7545,0.5413,403.8
